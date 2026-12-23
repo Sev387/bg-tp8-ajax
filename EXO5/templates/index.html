@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> <!-- Feuille de style externe -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+<body>
+    <h1>Results</h1>
+
+
+    <div class="container">
+        <div class="add-bar">
+            <label for="valNom">Nom:</label>
+            <input type="text" name="valNom" id="valNom">
+
+            <label for="valPrenom">Prenom:</label>
+            <input type="text" name="valPrenom" id="valPrenom">
+            
+        
+            <label for="valPoints">Points:</label>
+            <input type="number" name="valPoints" id="valPoints">
+
+            <div class="buttons">
+                <button class="btn-add" type="button" onclick="doNewData()">Ajouter</button>
+                <button type="button" class="btn-actualiser" onclick="actualiser()">Actualiser</button>
+            </div>
+
+
+
+        </div>
+
+    <table class="persons-table" border="1">
+        <thead>
+            <tr>
+                <th class="col_number">N°</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prenom</th>
+                <th class="col_number">Points</th>
+                <th class="col_chckbox">Select</th>
+            </tr>
+        </thead>
+
+        <tbody id="persons-body"></tbody>
+    </table>
+
+
+    <div class="table-footer">
+        <p id="p1">0 ligne(s)</p>
+        <p id="p3">Total point(s) = 0</p>
+    </div>
+
+</div>
+
+
+    <script src="/static/script.js"></script>
+
+    
+</body>
+</html>

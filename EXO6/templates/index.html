@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> <!-- Feuille de style externe -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+<body>
+    <h1>Results</h1>
+
+
+    <div class="container">
+        <div class="add-bar" id="add-bar">
+            <label for="valNom">Nom:</label>
+            <input type="text" name="valNom" id="valNom">
+
+            <label for="valPrenom">Prenom:</label>
+            <input type="text" name="valPrenom" id="valPrenom">
+            
+        
+            <label for="valPoints">Points:</label>
+            <input type="number" name="valPoints" id="valPoints">
+
+            <div class="buttons">
+                <button class="btn-add" type="button" onclick="doNewData()">Ajouter</button>
+                <button type="button" class="btn-actualiser" onclick="actualiser()">Actualiser</button>
+            </div>
+
+        </div>
+
+            <div class="edit_bar" id="edit_bar" hidden=true>
+                <div class="edit_group">
+                   <label for="editId">ID:</label>
+                   <input type="number" name="editId" id="editId" >
+
+                </div>
+
+                <div class="edit_group">
+                  <label for="editNom">Nom:</label>
+                  <input type="text" name="editNom" id="editNom">
+                </div>
+
+                <div class="edit_group">
+
+                    <label for="editPrenom">Prenom:</label>
+                    <input type="text" name="editPrenom" id="editPrenom">
+                </div>
+
+                <div class="edit_group">
+                    <label for="editPoints">Points:</label>
+                    <input type="number" name="editPoints" id="editPoints">
+
+                </div>
+            <div class="buttons">
+                <button class="btn-add" type="button" onclick="doEditData()">Edit</button>
+                <button type="button" class="btn-actualiser" onclick="annulerEdit()">Annuler</button>
+            </div>
+
+                </div>
+
+            </div>
+
+            
+        
+
+    <table class="persons-table" border="1">
+        <thead>
+            <tr>
+                <th class="col_number">N°</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prenom</th>
+                <th class="col_number">Points</th>
+                <th class="col_chckbox">Select</th>
+                <th class="col_edit">Edit</th>
+            </tr>
+        </thead>
+
+        <tbody id="persons-body"></tbody>
+    </table>
+
+
+    <div class="table-footer">
+        <p id="p1">0 ligne(s)</p>
+        <p id="p3">Total point(s) = 0</p>
+    </div>
+
+
+    <div id="container_btn">
+    <button class="btn-console" onclick="consoleTableau()">Console Tableau</button>
+
+    <button class="btn-del" onclick="deleteRow()">Supprimer</button>
+</div>
+
+</div>
+
+
+    <script src="/static/script.js"></script>
+
+    
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getData</title>
+</head>
+<body>
+
+    <h1>Contenu de persons </h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nom</th>
+                <th>Prenom</th>
+                <th>Points</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for p in persons %}
+            <tr>
+                <td>{{ p.no }}</td>
+                <td>{{ p.nom }}</td>
+                <td>{{ p.prenom }}</td>
+                <td>{{ p.points }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    
+
+    <a href="{{url_for ('index')}}" class="backlink">retour a l'acceuil</a>
+
+</body>
+</html>
